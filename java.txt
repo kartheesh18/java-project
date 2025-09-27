@@ -1,0 +1,662 @@
+1
+public class Main
+{
+	public static void main(String[] args) {
+		System.out.println("Hello World!");
+	}
+}
+
+2
+public class Main
+{
+	public static void main(String[] args) {
+		System.out.println("I need coffee too!!\n I need coffee too!!\n I need coffee too!!");
+	}
+}
+
+
+3
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	 Scanner sc = new Scanner(System.in);
+	 String name = sc.nextLine();
+		System.out.println("Welcome"+name);
+	}
+}
+
+4
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	 Scanner a = new Scanner(System.in);
+	  Scanner b = new Scanner(System.in);
+	   Scanner c = new Scanner(System.in);
+	  Scanner d = new Scanner(System.in);
+	 String name = a.nextLine();
+	 int age = b.nextInt();
+	 float  cgpa = c.nextFloat();
+	 String grade= d.nextLine();
+		System.out.println("Name"+name);
+	    System.out.println("Age"+age);
+	    System.out.println("Cgpa"+cgpa);
+	    System.out.println("Grade"+grade);
+	}
+}
+
+
+
+5
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int age = sc.nextInt();
+        sc.nextLine();
+        String name = sc.nextLine();
+
+        System.out.println("User Details:");
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+    }
+}
+
+
+6
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String name = sc.nextLine();
+        String membership = sc.nextLine();
+
+        System.out.println("Member Name: " + name);
+        System.out.println("Selected Membership: " + membership);
+    }
+}
+
+7
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int length = sc.nextInt();
+        int breadth = sc.nextInt();
+
+        int perimeter = 2 * (length + breadth);
+        int area = length * breadth;
+
+        System.out.println("The required length is " + perimeter + " m");
+        System.out.println("The required area of carpet is " + area + " sqm");
+    }
+}
+
+
+8
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int r = sc.nextInt();
+        int h = sc.nextInt();
+
+        double volume = 3.14 * r * r * h;
+        System.out.println(Math.round(volume));
+    }
+}
+9
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int minutes = sc.nextInt();
+        System.out.println(minutes * 60);
+    }
+}
+
+
+10
+
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int x = sc.nextInt();
+        int y = sc.nextInt();
+
+        int product = x * y;
+        int twelveHour = product % 12;
+        System.out.println(twelveHour);
+    }
+}
+
+String statement:
+
+1)import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+       
+        Scanner sc =new Scanner(System.in);
+
+        String input=sc.nextLine();
+        for(int i=input.length()-1;i>=0;i--) {
+            System.out.print(input.charAt(i));
+        }
+        
+    }
+}
+
+
+2)import java.util.Scanner;
+
+public class RemoveSpaces {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String text = sc.nextLine();
+        String result = text.replace(" ", "");
+        System.out.println(result);
+        sc.close();
+    }
+}
+
+
+3)import java.util.Scanner;
+
+public class RemoveSpaces {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String text = sc.nextLine();
+        String result = text.replace(" ", "");
+        System.out.println(result);
+        sc.close();
+    }
+}
+
+4)import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc=new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String s2 = sc.nextLine();
+        String c = s1+s2;
+      String result = c.replaceAll(" ","");
+        System.out.print(result);
+    }
+}
+
+5)import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String str=sc.nextLine();
+        str=str.toLowerCase();
+        int a=0;
+        for(int i=0;i<str.length();i++) {
+            char ch=str.charAt(i);
+            if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u') {
+                a++;
+            }
+        }
+        System.out.println(a);
+    }
+}
+
+6)import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        char[] ch1=s1.toCharArray();
+        char[] ch2=s2.toCharArray();
+        Arrays.sort(ch1);
+        Arrays.sort(ch2);
+        s1=String.valueOf(ch1);
+        s2=String.valueOf(ch2);
+        if(s1.equals(s2)) {
+            System.out.println("The given strings are an anagram");
+        }
+        else {
+            System.out.println("The given strings are not an anagram");
+        }
+    }
+}
+
+Array statement:
+1)import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+Scanner s=new Scanner(System.in);
+int n=s.nextInt();
+int a[]=new int[n];
+for(int i=0;i<n;i++)
+{
+a[i]=s.nextInt();
+}
+int Youngest=a[0];
+int Oldest=a[0];
+for(int i=1;i<n;i++)
+{
+if(a[i]>Oldest){
+   
+Oldest=a[i];
+}
+if(a[i]<Youngest)
+{
+Youngest=a[i];
+
+}
+}
+System.out.println("Youngest="+Youngest);
+System.out.println("Oldest="+Oldest);
+}
+    
+}
+
+2)import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int n=sc.nextInt();
+       int a[]=new int[n];
+       for(int i=0;i<n;i++) {
+     a[i]=sc.nextInt();
+
+}
+int add = sc.nextInt();
+int index = -1;
+for(int i=0;i<n;i++) {
+if(a[i]==add) {   
+index = i;
+}
+
+    }
+if(index==-1) {
+System.out.println("-1"); 
+} else { 
+
+System.out.printf("Door Number is %03d-DN\n",index);
+}
+    }
+    }
+
+3)import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int positiveCount = 0;
+        int negativeCount = 0;
+        for (int num : arr) {
+            if (num > 0) {
+                positiveCount++;
+            } else if (num < 0) {
+                negativeCount++;
+            }
+        }
+        System.out.printf("Count of Positive Integer is %.2f\n", (double) positiveCount);
+        System.out.printf("Count of Negative Integer is %.2f\n", (double) negativeCount);
+
+        sc.close();
+    }
+}
+
+Looping statement:
+1)import java.util.Scanner;
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int num=sc.nextInt();
+        int temp=num, sum=0;
+        while(temp>0) {
+            sum+=temp % 10;
+            temp/=10;
+        }
+        if(num%sum == 0) {
+            System.out.println("Harshad Number");
+        } else {
+            System.out.println("Not Harshad Number");
+        }
+    }
+}
+
+
+2)import java.util.Scanner;
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int num=sc.nextInt();
+        int temp=num, sum=0;
+        while(temp>0) {
+            sum+=temp % 10;
+            temp/=10;
+        }
+        if(num%sum == 0) {
+            System.out.println("Harshad Number");
+        } else {
+            System.out.println("Not Harshad Number");
+        }
+    }
+}
+
+3)import java.util.Scanner;
+public class SumOfDigits {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        if(num>=100 || num<=-100) {
+            int temp=Math.abs(num); 
+            int sum=0;
+            while(temp > 0) {
+                sum+=temp % 10;
+                temp/=10;
+            }
+            System.out.println("Sum of digit is "+sum);
+        } else {
+            System.out.println("Invalid Input");
+        }
+    }
+}
+
+4)import java.util.Scanner;
+public class FibonacciRangeSum {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        if(n<1 || n>20 || m<1 || m>20) {
+            System.out.println("Invalid Input");
+            return;
+        }
+        if(n>m) {
+            int temp=n;
+            n=m;
+            m=temp;
+        }
+        long[] fib=new long[m + 1];
+        fib[1]=0; 
+        if (m>=2) fib[2] = 1; 
+        for (int i=3; i<=m; i++) {
+            fib[i]=fib[i - 1] + fib[i - 2];
+        }
+        long sum=0;
+        for (int i=n; i<=m; i++) {
+            sum+=fib[i];
+        }
+        System.out.println("The Sum of Fibonacci value is " + (double) sum);
+    }
+}
+
+5)import java.util.Scanner;
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        if(n<1 || n>9) {
+            System.out.println("Invalid Input");
+            return;
+        }
+        for(int i=1; i<=n; i++) {
+            System.out.println(n + " x " + i + " = " +(n * i));
+        }
+    }
+}
+
+6)import java.util.Scanner;
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        if(n<1 || n>9) {
+            System.out.println("Invalid Input");
+            return;
+        }
+        for(int i=1; i<=n; i++) {
+            System.out.println(n + " x " + i + " = " +(n * i));
+        }
+    }
+}
+
+7)import java.util.Scanner;
+public class SwapDigits {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String num=sc.nextLine().trim();
+        if(num.length() < 2) {
+            System.out.println("STDOUT");
+            return;
+        }
+        char first=num.charAt(0);
+        char second=num.charAt(1);
+        String swapped=""+second+first;
+        System.out.println(swapped);
+    }
+}
+
+Control statement:
+1)import java.util.Scanner;
+public class Main {
+    public static double calculateGrossSalary(int basicSalary) {
+        double hra,da,gross;
+        if(basicSalary<15000) {
+            hra=0.15 * basicSalary;
+            da=0.90 * basicSalary;
+        } else {
+            hra=5000;
+            da=0.98 * basicSalary;
+        }   
+        gross=basicSalary+hra+da;
+        return gross;
+    }
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int basicSalary=sc.nextInt();
+        double grossSalary=calculateGrossSalary(basicSalary);
+        System.out.printf("%.2f", grossSalary);
+    }
+}
+
+2)import java.util.Scanner;
+
+public class PlacementEligibility {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String name = sc.nextLine();
+        int arrears = sc.nextInt();
+        int cgpa = sc.nextInt();
+        System.out.println("Name of the Student:" + name); 
+        
+        if ((arrears == 1 && cgpa > 70) || ((arrears == 1 || arrears == 2) && cgpa > 75)) {
+            System.out.println(name + " is Eligible for Placement");
+        } else {
+            System.out.println(name + " is Not Eligible for Placement");
+        }
+        sc.close();
+    }
+}
+
+3)import java.util.Scanner;
+public class WeekdayName {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt(); 
+        switch(num) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            case 4:
+                System.out.println("Thursday");
+                break;
+            case 5:
+                System.out.println("Friday");
+                break;
+            case 6:
+                System.out.println("Saturday");
+                break;
+            case 7:
+                System.out.println("Sunday");
+                break;
+            default:
+                System.out.println("Enter a valid Input");
+        }
+        
+        sc.close();
+    }
+}
+
+4)import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+
+        if (a > b && a > c) {
+                System.out.println("a is largest then b and c");
+            } 
+            
+        else if (b > c && b>a) {
+                System.out.println("b is largest then a and c");
+            } else {
+                System.out.println("c is largest then a and b");
+        sc.close();
+        }
+    }
+}
+
+5)import java.util.Scanner;
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int num1=sc.nextInt();
+        int num2=sc.nextInt();
+        char operator=sc.next().charAt(0);
+        double result;
+        switch (operator) {
+            case'+':
+                result = num1+num2;
+                System.out.println("Addition of two number is " + result);
+                break;
+            case'-':
+                result = num1-num2;
+                System.out.println("Subtraction of two number is " + result);
+                break;
+            case'*':
+                result = num1*num2;
+                System.out.println("Multiplication of two number is " + result);
+                break;
+            case'/':
+                if (num2 != 0) {
+                    result = (double) num1 / num2;
+                    System.out.println("Division of two number is " + result);
+                } else {
+                    System.out.println("Division by zero is not allowed");
+                }
+                break;
+            case'%':
+                if (num2 != 0) {
+                    result = num1%num2;
+                    System.out.println("Modulo of two number is " + result);
+                } else {
+                    System.out.println("Modulo by zero is not allowed");
+                }
+                break;
+            default:
+                System.out.println("Invalid Input");
+        sc.close();
+        }
+    }
+}
+
+6)import java.util.Scanner;
+public class Solution {
+
+    public static void main(String[] args) {
+        /* Enter your code here. Read input from STDIN. Print output to STDOUT. Your class should be named Solution. */
+        Scanner sc=new Scanner(System.in);
+        int num=sc.nextInt();
+        if( num > 0) {
+            System.out.println("positive");
+        }
+        else if( num < 0) {
+            System.out.println("negative");
+        }
+        else {
+            System.out.println("zero");
+    sc.close();
+        }
+        
+    }
+}
+
+7)import java.util.Scanner;
+public class PalindromeCheck {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int num=sc.nextInt();
+        if (num>=100 && num<=999) {
+            int original= num;
+            int reversed=0;
+            while (num > 0) {
+                int digit=num % 10;
+                reversed=reversed * 10 + digit;
+                num=num/10;
+            }
+            if (original == reversed) {
+                System.out.println("palindrome");
+            } else {
+                System.out.println("not palindrome");
+            }
+        } else {
+            System.out.println("Invalid Input");
+        sc.close();
+        }
+    }
+}
+
+
